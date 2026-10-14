@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/coffee_shop.db
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.DS_Store
+Thumbs.db

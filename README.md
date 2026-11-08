@@ -1,3 +1,5 @@
+[![CI](https://github.com/cznajarro/sql_coffee/actions/workflows/ci.yml/badge.svg)](https://github.com/cznajarro/sql_coffee/actions/workflows/ci.yml)
+
 # ☕ SQL Coffee
  
 A coffee-shop idle/management mini-game built with **Python + Pygame** that doubles as a **data generator**: every customer, sale, and upgrade purchase is written to a **SQLite database** in real time, producing a clean dataset you can explore with SQL and visualize in a dashboard.
